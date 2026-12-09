@@ -126,9 +126,9 @@
   border: 0 !important;
   display: flex !important;
   height: 2px !important;
-  left: 0 !important;
-  right: 0 !important;
-  top: 0 !important;
+  left: env(safe-area-inset-left, 0) !important;
+  right: env(safe-area-inset-right, 0) !important;
+  top: env(safe-area-inset-top, 0) !important;
   margin: 6px 10px 0 10px !important;
   padding: 0 2px !important;
   position: absolute !important;
